@@ -1,0 +1,17 @@
+#pragma once
+
+#include <array>
+
+#include <ka/exact/GridParameters.hpp>
+
+namespace ka
+{
+
+/// @brief Grid parameters by the bit width of the world cell grid coordinates.
+constexpr std::array g_predefined_epsg_3857_grids = {
+    // clang-format off
+${GRID_PARAMETERS_ARRAY}
+    // clang-format on
+};
+
+} // namespace ka

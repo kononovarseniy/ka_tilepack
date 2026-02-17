@@ -63,9 +63,6 @@ IncludeCategories:
   # tiny_gltf includes
   - Regex: '<tiny_gltf\.h>'
     Priority: 12
-  # stl includes
-  - Regex: "<[[:alnum:]_.]+>"
-    Priority: 3
   # boost includes
   - Regex: "<boost/.+>"
     Priority: 4
@@ -78,6 +75,18 @@ IncludeCategories:
   # gsl includes
   - Regex: "<gsl/.+>"
     Priority: 7
+  # sqlite3 includes
+  - Regex: "<magic_enum/magic_enum.hpp>"
+    Priority: 8
+  # sqlite3 includes
+  - Regex: "<sqlite3.h>"
+    Priority: 9
+  # stl includes
+  - Regex: "<[[:alnum:]_.]+>"
+    Priority: 3
+  # Tracy
+  - Regex: "<tracy/.+>"
+    Priority: 101
   # Our includes
   - Regex: '<[[:alnum:]_/]+\.(hpp|pb.h)>'
     Priority: 100
